@@ -1,4 +1,4 @@
-Welcome to the SAM--join-messages wiki!
+Welcome to the SAM-join-messages wiki!
 Let me explain the code.
 
 First here is the code:
